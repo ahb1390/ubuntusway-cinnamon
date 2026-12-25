@@ -1,0 +1,576 @@
+/* Ubuntu Sway Cinnamon v2.0 - Unified Yaru-Sway Desktop Theme
+ * Grounded in official Ubuntu-Sway/ubuntu-sway-default-settings (resolute 26.04.10)
+ * waybar/style.css, nwg-drawer/drawer.css, mako/config, swayosd/style.css, yaru-sway/variables
+ */
+
+/* ===================== TOP PANEL (Waybar parity) ===================== */
+
+.ubuntusway-panel {
+    background-color: #2f2f2f;
+    color: #ffffff;
+    border-top: 0px;
+    border-bottom: 1px solid #1b1b1b;
+    font-family: Ubuntu;
+    font-size: 10pt;
+    padding: 0px 4px;
+}
+
+.ubuntusway-panel-pill {
+    background-color: #317b79;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 2px 7px;
+    margin: 4px 2px;
+    font-family: Ubuntu;
+    font-size: 9pt;
+    font-weight: 500;
+}
+
+.ubuntusway-drawer-btn {
+    background-color: #317b79;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 2px 9px;
+    margin: 4px 4px 4px 2px;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+    font-weight: 600;
+}
+
+.ubuntusway-app-grid {
+    spacing: 10px;
+}
+
+.ubuntusway-app-row {
+    spacing: 10px;
+}
+
+.ubuntusway-app-tile {
+    background-color: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 10px 6px;
+}
+
+.ubuntusway-app-tile:hover {
+    background-color: rgba(255, 255, 255, 0.11);
+    border: 2px solid #41535B;
+}
+
+.ubuntusway-app-tile-selected {
+    background-color: rgba(49, 123, 121, 0.85);
+    border: 2px solid #bdc3c7;
+}
+
+.ubuntusway-drawer-btn:hover {
+    background-color: #3b8e8c;
+}
+
+.ubuntusway-ws-bar {
+    spacing: 2px;
+    padding: 0px 2px;
+}
+
+.ubuntusway-ws-btn {
+    background-color: transparent;
+    color: #bdc3c7;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 2px 5px;
+    margin: 4px 1px;
+    font-family: Ubuntu;
+    font-size: 9pt;
+    font-weight: 600;
+    min-width: 18px;
+}
+
+.ubuntusway-ws-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.ubuntusway-ws-btn-occupied {
+    background-color: rgba(65, 83, 91, 0.55);
+    color: #eff0f1;
+    border: 1px solid #41535B;
+}
+
+.ubuntusway-ws-btn-active {
+    background-color: #317b79;
+    color: #ffffff;
+    border: 1px solid #317b79;
+    font-weight: bold;
+}
+
+.ubuntusway-ws-btn-urgent {
+    background-color: rgba(218, 68, 83, 0.25);
+    color: #da4453;
+    border: 1px solid #da4453;
+    font-weight: bold;
+}
+
+.ubuntusway-active-window {
+    spacing: 6px;
+    padding: 0px 10px;
+    margin: 4px 2px;
+    color: #eff0f1;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+}
+
+.ubuntusway-layout-badge {
+    background-color: #1b1b1b;
+    color: #e6cd69;
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-family: monospace;
+    font-size: 8.5pt;
+    font-weight: bold;
+}
+
+.ubuntusway-mode-badge {
+    background-color: #e6cd69;
+    color: #1b1b1b;
+    border-radius: 4px;
+    padding: 2px 10px;
+    margin: 4px 4px;
+    font-family: Ubuntu;
+    font-size: 9pt;
+    font-weight: bold;
+}
+
+.ubuntusway-scratch-badge {
+    background-color: #41535B;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin: 4px 3px;
+    font-family: Ubuntu;
+    font-size: 9pt;
+    font-weight: bold;
+}
+
+.ubuntusway-scratch-badge:hover {
+    background-color: #317b79;
+}
+
+.ubuntusway-power-icon-btn {
+    background-color: #317b79;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 2px 9px;
+    margin: 4px 2px 4px 4px;
+}
+
+.ubuntusway-power-icon-btn:hover {
+    background-color: #da4453;
+}
+
+.ubuntusway-stats-box {
+    spacing: 3px;
+}
+
+/* ===================== BORDERS & CONTAINER HEADERS ===================== */
+
+.ubuntusway-border {
+    background-color: transparent;
+    border: 2px solid #317b79;
+    border-radius: 0px;
+}
+
+.ubuntusway-border-urgent {
+    background-color: transparent;
+    border: 2px solid #da4453;
+    border-radius: 0px;
+}
+
+.ubuntusway-container-header {
+    background-color: #1b1b1b;
+    border: 1px solid #1b1b1b;
+    padding: 0px;
+    spacing: 1px;
+}
+
+.ubuntusway-tab {
+    background-color: #2f2f2f;
+    color: #bdc3c7;
+    border-top: 1px solid #41535B;
+    border-right: 1px solid #1b1b1b;
+    border-bottom: 0px;
+    border-left: 1px solid #1b1b1b;
+    padding: 2px 8px;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+}
+
+.ubuntusway-tab:hover {
+    background-color: #41535B;
+    color: #ffffff;
+}
+
+.ubuntusway-tab-active {
+    background-color: #317b79;
+    color: #ffffff;
+    border-top: 1px solid #bdc3c7;
+    border-right: 1px solid #bdc3c7;
+    border-left: 1px solid #bdc3c7;
+    font-weight: bold;
+}
+
+.ubuntusway-tab-urgent {
+    background-color: #da4453;
+    color: #ffffff;
+    border-top: 1px solid #db7b55;
+    font-weight: bold;
+}
+
+.ubuntusway-stack-row {
+    background-color: #2f2f2f;
+    color: #bdc3c7;
+    border-bottom: 1px solid #1b1b1b;
+    border-left: 2px solid #1b1b1b;
+    border-right: 2px solid #1b1b1b;
+    padding: 1px 8px;
+    font-family: Ubuntu;
+    font-size: 9pt;
+}
+
+.ubuntusway-stack-row:hover {
+    background-color: #41535B;
+    color: #ffffff;
+}
+
+.ubuntusway-stack-row-active {
+    background-color: #317b79;
+    color: #ffffff;
+    border-left: 2px solid #bdc3c7;
+    border-right: 2px solid #bdc3c7;
+    font-weight: bold;
+}
+
+.ubuntusway-stack-row-urgent {
+    background-color: #da4453;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.ubuntusway-divider {
+    background-color: transparent;
+}
+
+.ubuntusway-divider:hover {
+    background-color: rgba(49, 123, 121, 0.55);
+}
+
+/* ===================== OSD (swayosd style) ===================== */
+
+.ubuntusway-osd {
+    background-color: rgba(47, 47, 47, 0.94);
+    border: 2px solid #317b79;
+    border-radius: 10px;
+    padding: 8px 16px;
+}
+
+.ubuntusway-osd-resize {
+    background-color: rgba(27, 27, 27, 0.95);
+    border: 2px solid #e6cd69;
+    border-radius: 8px;
+    padding: 7px 16px;
+}
+
+.ubuntusway-osd-label {
+    color: #ffffff;
+    font-family: Ubuntu;
+    font-size: 11pt;
+    font-weight: bold;
+}
+
+/* ===================== FULL APPLICATION DRAWER (nwg-drawer parity) ===================== */
+
+.ubuntusway-modal-backdrop {
+    background-color: rgba(16, 18, 20, 0.62);
+}
+
+.ubuntusway-drawer {
+    background-color: rgba(47, 47, 47, 0.98);
+    border: 2px solid #317b79;
+    border-radius: 6px;
+    padding: 18px 20px;
+    spacing: 12px;
+}
+
+.ubuntusway-drawer-topbar {
+    spacing: 12px;
+}
+
+.ubuntusway-drawer-entry {
+    background-color: rgba(0, 0, 0, 0.30);
+    color: #ffffff;
+    border: 1px solid #41535B;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-family: Ubuntu;
+    font-size: 11pt;
+    caret-color: #bdc3c7;
+    selected-color: #1b1b1b;
+    selection-background-color: #317b79;
+}
+
+.ubuntusway-drawer-entry:focus {
+    border: 1px solid #317b79;
+}
+
+.ubuntusway-drawer-count {
+    background-color: #1b1b1b;
+    color: #bdc3c7;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+}
+
+.ubuntusway-drawer-error {
+    background-color: rgba(218, 68, 83, 0.22);
+    border: 1px solid #da4453;
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 6px 10px;
+    font-size: 9.5pt;
+}
+
+.ubuntusway-cat-bar {
+    spacing: 4px;
+    padding: 2px 0px;
+}
+
+.ubuntusway-cat-btn {
+    background-color: transparent;
+    color: #bdc3c7;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 5px 10px;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+}
+
+.ubuntusway-cat-btn:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #ffffff;
+}
+
+.ubuntusway-cat-btn-active {
+    background-color: #317b79;
+    color: #ffffff;
+    border: 1px solid #bdc3c7;
+    font-weight: bold;
+}
+
+.ubuntusway-pinned-box {
+    padding-bottom: 10px;
+    border-bottom: 1px solid #41535B;
+    spacing: 6px;
+}
+
+.ubuntusway-section-label {
+    color: #bdc3c7;
+    font-family: Ubuntu;
+    font-size: 8.5pt;
+    font-weight: bold;
+    padding-left: 4px;
+}
+
+.ubuntusway-drawer-scroll {
+    padding-right: 4px;
+}
+
+.ubuntusway-app-grid {
+    spacing: 8px;
+}
+
+.ubuntusway-app-row {
+    spacing: 8px;
+}
+
+.ubuntusway-app-tile {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 10px 6px;
+}
+
+.ubuntusway-app-tile:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    border: 1px solid #41535B;
+}
+
+.ubuntusway-app-tile-selected {
+    background-color: #317b79;
+    border: 1px solid #bdc3c7;
+}
+
+.ubuntusway-app-tile-label {
+    color: #eff0f1;
+    font-family: Ubuntu;
+    font-size: 9pt;
+    text-align: center;
+    padding-top: 6px;
+}
+
+.ubuntusway-app-fav-star {
+    color: #e6cd69;
+    font-size: 8.5pt;
+}
+
+.ubuntusway-drawer-hint {
+    color: #bdc3c7;
+    font-family: Ubuntu;
+    font-size: 8.5pt;
+    text-align: center;
+    padding-top: 4px;
+}
+
+/* ===================== SWITCHER & CHEATSHEET ===================== */
+
+.ubuntusway-launcher {
+    background-color: rgba(47, 47, 47, 0.98);
+    border: 2px solid #317b79;
+    border-radius: 6px;
+    padding: 12px;
+    width: 680px;
+}
+
+.ubuntusway-launcher-entry {
+    background-color: #1b1b1b;
+    color: #ffffff;
+    border: 1px solid #41535B;
+    border-radius: 4px;
+    padding: 7px 10px;
+    font-family: Ubuntu;
+    font-size: 11pt;
+    caret-color: #bdc3c7;
+    selected-color: #1b1b1b;
+    selection-background-color: #317b79;
+}
+
+.ubuntusway-launcher-list {
+    margin-top: 8px;
+    spacing: 2px;
+}
+
+.ubuntusway-launcher-item {
+    background-color: transparent;
+    color: #eff0f1;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    padding: 7px 10px;
+    spacing: 8px;
+}
+
+.ubuntusway-launcher-item:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.ubuntusway-launcher-item-selected {
+    background-color: #317b79;
+    color: #ffffff;
+    border: 1px solid #bdc3c7;
+}
+
+.ubuntusway-launcher-title {
+    font-family: Ubuntu;
+    font-size: 10.5pt;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.ubuntusway-launcher-subtitle {
+    font-family: Ubuntu;
+    font-size: 8.5pt;
+    color: #bdc3c7;
+}
+
+.ubuntusway-badge {
+    background-color: #1b1b1b;
+    color: #e6cd69;
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-family: monospace;
+    font-size: 8.5pt;
+}
+
+.ubuntusway-cheatsheet-row {
+    background-color: rgba(27, 27, 27, 0.65);
+    border-radius: 4px;
+    padding: 5px 10px;
+    spacing: 12px;
+}
+
+.ubuntusway-cheatsheet-key {
+    background-color: #317b79;
+    color: #ffffff;
+    border-radius: 3px;
+    padding: 2px 8px;
+    font-family: monospace;
+    font-size: 9pt;
+    font-weight: bold;
+    min-width: 190px;
+}
+
+.ubuntusway-cheatsheet-desc {
+    color: #eff0f1;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+}
+
+/* ===================== POWER MENU (nwg-bar parity) ===================== */
+
+.ubuntusway-power-dialog {
+    background-color: rgba(47, 47, 47, 0.98);
+    border: 2px solid #317b79;
+    border-radius: 6px;
+    padding: 18px 22px;
+    spacing: 12px;
+}
+
+.ubuntusway-power-title {
+    color: #ffffff;
+    font-family: Ubuntu;
+    font-size: 13pt;
+    font-weight: bold;
+    text-align: center;
+}
+
+.ubuntusway-power-subtitle {
+    color: #bdc3c7;
+    font-family: Ubuntu;
+    font-size: 9.5pt;
+    text-align: center;
+}
+
+.ubuntusway-power-row {
+    spacing: 10px;
+}
+
+.ubuntusway-power-btn {
+    background-color: #1b1b1b;
+    color: #eff0f1;
+    border: 1px solid #41535B;
+    border-radius: 4px;
+    padding: 10px 18px;
+    font-family: Ubuntu;
+    font-size: 10.5pt;
+    font-weight: bold;
+    min-width: 112px;
+}
+
+.ubuntusway-power-btn-selected {
+    background-color: #317b79;
+    color: #ffffff;
+    border: 1px solid #bdc3c7;
+}
+
+.ubuntusway-power-btn-danger {
+    background-color: #da4453;
+    color: #ffffff;
+    border: 1px solid #bdc3c7;
+}

@@ -1,0 +1,10 @@
+{
+    "uuid": "ubuntusway-tiler@local",
+    "name": "Ubuntu Sway Cinnamon",
+    "description": "Complete Ubuntu Sway Remix 26.04 inspired desktop experience for Linux Mint Cinnamon: Waybar-style top panel with real Cinnamon applets, full scrollable nwg-drawer Application Grid with real Desktop Entry categories, container-tree tiling (hybrid autotiling, tabbed/stacked, scratchpad, resize mode, Yaru-Sway theme), and atomic backup/restore.",
+    "version": "2.0.0",
+    "url": "https://github.com/Ubuntu-Sway/ubuntu-sway-default-settings",
+    "cinnamon-version": [
+        "6.8"
+    ]
+}

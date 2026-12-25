@@ -1,0 +1,548 @@
+{
+    "layout": {
+        "type": "layout",
+        "pages": [
+            "desktop-page",
+            "appearance-page",
+            "behavior-page",
+            "keybindings-page"
+        ],
+        "desktop-page": {
+            "type": "page",
+            "title": "Desktop & Panel",
+            "sections": [
+                "panel-section",
+                "drawer-section",
+                "apps-section"
+            ]
+        },
+        "appearance-page": {
+            "type": "page",
+            "title": "Appearance & Gaps",
+            "sections": [
+                "gaps-section",
+                "border-section",
+                "containers-section"
+            ]
+        },
+        "behavior-page": {
+            "type": "page",
+            "title": "Tiling & System",
+            "sections": [
+                "tiling-section",
+                "workspace-section",
+                "system-section",
+                "rules-section"
+            ]
+        },
+        "keybindings-page": {
+            "type": "page",
+            "title": "Keybindings",
+            "sections": [
+                "kb-nav-section",
+                "kb-layout-section",
+                "kb-apps-section"
+            ]
+        },
+        "panel-section": {
+            "type": "section",
+            "title": "Waybar-style Top Panel (reuses real Cinnamon panel & applets)",
+            "keys": [
+                "enable-top-panel",
+                "panel-height",
+                "show-window-title",
+                "show-system-stats",
+                "show-help-button",
+                "show-power-button",
+                "waybar-clock-format"
+            ]
+        },
+        "drawer-section": {
+            "type": "section",
+            "title": "Application Drawer (all installed apps, scrollable grid)",
+            "keys": [
+                "launcher-mode",
+                "drawer-columns",
+                "drawer-icon-size",
+                "drawer-show-favorites-strip"
+            ]
+        },
+        "apps-section": {
+            "type": "section",
+            "title": "Terminal",
+            "keys": [
+                "terminal-cmd"
+            ]
+        },
+        "gaps-section": {
+            "type": "section",
+            "title": "Gaps (Ubuntu Sway defaults: inner 6px, outer 0px)",
+            "keys": [
+                "inner-gap",
+                "outer-gap",
+                "smart-gaps",
+                "gap-step-px"
+            ]
+        },
+        "border-section": {
+            "type": "section",
+            "title": "Borders & OSD (Yaru-Sway)",
+            "keys": [
+                "show-border",
+                "smart-borders",
+                "border-floating",
+                "border-width",
+                "focused-border-color",
+                "focused-accent-color",
+                "unfocused-border-color",
+                "unfocused-bg-color",
+                "urgent-color",
+                "show-osd"
+            ]
+        },
+        "containers-section": {
+            "type": "section",
+            "title": "Tabbed / Stacked & Decorations",
+            "keys": [
+                "tab-bar-height",
+                "stack-row-height",
+                "strip-ssd-decorations"
+            ]
+        },
+        "tiling-section": {
+            "type": "section",
+            "title": "Tiling & Resize",
+            "keys": [
+                "tiling-enabled",
+                "autotiling-policy",
+                "resize-step-px",
+                "min-window-size-px",
+                "tile-existing-on-enable",
+                "focus-wrapping",
+                "focus-follows-mouse",
+                "enable-mouse-tiling-drag",
+                "retile-button",
+                "reload-button"
+            ]
+        },
+        "workspace-section": {
+            "type": "section",
+            "title": "Workspaces",
+            "keys": [
+                "manage-workspaces",
+                "focus-after-move"
+            ]
+        },
+        "system-section": {
+            "type": "section",
+            "title": "Cinnamon / Muffin Integration",
+            "keys": [
+                "override-conflicts",
+                "disable-muffin-snap",
+                "switch-layout-alt-shift",
+                "enable-persian-keysym-aliases",
+                "enable-arrow-keys",
+                "alt-tab-mode"
+            ]
+        },
+        "rules-section": {
+            "type": "section",
+            "title": "Extra Floating Exceptions (WM_CLASS / Title)",
+            "keys": [
+                "floating-exceptions"
+            ]
+        },
+        "kb-nav-section": {
+            "type": "section",
+            "title": "Focus & Move (H/J/K/L paired with Arrows)",
+            "keys": [
+                "kb-focus-left",
+                "kb-focus-down",
+                "kb-focus-up",
+                "kb-focus-right",
+                "kb-move-left",
+                "kb-move-down",
+                "kb-move-up",
+                "kb-move-right"
+            ]
+        },
+        "kb-layout-section": {
+            "type": "section",
+            "title": "Layouts, Resize, Scratchpad & Workspaces",
+            "keys": [
+                "kb-split-h",
+                "kb-split-v",
+                "kb-layout-stacking",
+                "kb-layout-tabbed",
+                "kb-layout-toggle-split",
+                "kb-focus-parent",
+                "kb-fullscreen",
+                "kb-focus-mode-toggle",
+                "kb-floating-toggle",
+                "kb-resize-mode",
+                "kb-scratchpad-move",
+                "kb-scratchpad-show",
+                "kb-ws-back-and-forth",
+                "kb-ws-empty",
+                "kb-move-ws-empty",
+                "kb-move-switch-ws-empty",
+                "kb-launcher-ws-empty",
+                "kb-top-prev",
+                "kb-top-next"
+            ]
+        },
+        "kb-apps-section": {
+            "type": "section",
+            "title": "Applications, Switcher, Help & Session",
+            "keys": [
+                "kb-terminal-cwd",
+                "kb-terminal-default",
+                "kb-launcher",
+                "kb-kill",
+                "kb-reload",
+                "kb-window-switcher",
+                "kb-help",
+                "kb-exit-menu"
+            ]
+        }
+    },
+    "enable-top-panel": {
+        "type": "switch",
+        "default": true,
+        "description": "Transform Cinnamon panel into Ubuntu Sway Waybar-style top panel (restored on disable)"
+    },
+    "panel-height": {
+        "type": "spinbutton",
+        "default": 37,
+        "min": 26,
+        "max": 52,
+        "step": 1,
+        "units": "px",
+        "description": "Top panel height (Ubuntu Sway Waybar default: 37px)"
+    },
+    "show-window-title": {
+        "type": "switch",
+        "default": true,
+        "description": "Show focused window title & layout tag in top panel"
+    },
+    "show-system-stats": {
+        "type": "switch",
+        "default": true,
+        "description": "Show live CPU and Memory usage modules in top panel"
+    },
+    "show-help-button": {
+        "type": "switch",
+        "default": true,
+        "description": "Show Help / Keybindings cheatsheet button in top panel"
+    },
+    "show-power-button": {
+        "type": "switch",
+        "default": true,
+        "description": "Show Power menu button in top panel"
+    },
+    "waybar-clock-format": {
+        "type": "switch",
+        "default": true,
+        "description": "Use Ubuntu Sway Waybar clock format (%e %b %H:%M) on calendar applet"
+    },
+    "launcher-mode": {
+        "type": "combobox",
+        "default": "native",
+        "options": {
+            "Full nwg-drawer-style Application Grid (all apps)": "native",
+            "Cinnamon panel menu (when top panel override is off)": "cinnamon-menu"
+        },
+        "description": "Application launcher for Super+D"
+    },
+    "drawer-columns": {
+        "type": "spinbutton",
+        "default": 6,
+        "min": 4,
+        "max": 10,
+        "step": 1,
+        "description": "Application grid columns"
+    },
+    "drawer-icon-size": {
+        "type": "spinbutton",
+        "default": 48,
+        "min": 24,
+        "max": 72,
+        "step": 4,
+        "units": "px",
+        "description": "Application grid icon size"
+    },
+    "drawer-show-favorites-strip": {
+        "type": "switch",
+        "default": true,
+        "description": "Show pinned Favorites strip at top of All Applications view"
+    },
+    "terminal-cmd": {
+        "type": "entry",
+        "default": "",
+        "description": "Terminal executable (leave empty to auto-detect Cinnamon default terminal)"
+    },
+    "tiling-enabled": {
+        "type": "switch",
+        "default": true,
+        "description": "Enable tiling window management"
+    },
+    "inner-gap": {
+        "type": "spinbutton",
+        "default": 6,
+        "min": 0,
+        "max": 64,
+        "step": 1,
+        "units": "px",
+        "description": "Inner gap between tiled windows"
+    },
+    "outer-gap": {
+        "type": "spinbutton",
+        "default": 0,
+        "min": 0,
+        "max": 64,
+        "step": 1,
+        "units": "px",
+        "description": "Outer gap from monitor work area edges"
+    },
+    "smart-gaps": {
+        "type": "switch",
+        "default": true,
+        "description": "Smart gaps (remove gaps when only one tiled window is visible)"
+    },
+    "gap-step-px": {
+        "type": "spinbutton",
+        "default": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1,
+        "units": "px",
+        "description": "Gap adjustment step in Resize mode (+/-)"
+    },
+    "show-border": {
+        "type": "switch",
+        "default": true,
+        "description": "Draw active window border overlay"
+    },
+    "smart-borders": {
+        "type": "switch",
+        "default": true,
+        "description": "Smart borders (hide border when only one tiled window is visible)"
+    },
+    "border-floating": {
+        "type": "switch",
+        "default": true,
+        "description": "Draw focused border on floating windows too"
+    },
+    "border-width": {
+        "type": "spinbutton",
+        "default": 2,
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "units": "px",
+        "description": "Border thickness (Ubuntu Sway default: 2px)"
+    },
+    "focused-border-color": {
+        "type": "colorchooser",
+        "default": "#317b79",
+        "description": "Focused border / accent color (Yaru-Sway #317b79)"
+    },
+    "focused-accent-color": {
+        "type": "colorchooser",
+        "default": "#bdc3c7",
+        "description": "Focused border highlight (Yaru-Sway #bdc3c7)"
+    },
+    "unfocused-border-color": {
+        "type": "colorchooser",
+        "default": "#1b1b1b",
+        "description": "Unfocused border color (Yaru-Sway #1b1b1b)"
+    },
+    "unfocused-bg-color": {
+        "type": "colorchooser",
+        "default": "#2f2f2f",
+        "description": "Unfocused background color (Yaru-Sway #2f2f2f)"
+    },
+    "urgent-color": {
+        "type": "colorchooser",
+        "default": "#da4453",
+        "description": "Urgent window highlight color (Yaru-Sway #da4453)"
+    },
+    "show-osd": {
+        "type": "switch",
+        "default": true,
+        "description": "Show OSD for resize mode, splits, layouts, gaps, and scratchpad"
+    },
+    "tab-bar-height": {
+        "type": "spinbutton",
+        "default": 24,
+        "min": 18,
+        "max": 40,
+        "step": 1,
+        "units": "px",
+        "description": "Height of Tabbed container header bar"
+    },
+    "stack-row-height": {
+        "type": "spinbutton",
+        "default": 22,
+        "min": 16,
+        "max": 36,
+        "step": 1,
+        "units": "px",
+        "description": "Height of each row in Stacked container header"
+    },
+    "strip-ssd-decorations": {
+        "type": "switch",
+        "default": true,
+        "description": "Hide X11 server-side titlebars via _MOTIF_WM_HINTS on tiled windows (restored on float/disable)"
+    },
+    "autotiling-policy": {
+        "type": "combobox",
+        "default": "ubuntu-sway-hybrid",
+        "options": {
+            "Ubuntu Sway Hybrid (odd workspaces auto, even manual)": "ubuntu-sway-hybrid",
+            "Always auto (all workspaces)": "always",
+            "Manual only (standard Sway)": "never"
+        },
+        "description": "Autotiling policy"
+    },
+    "resize-step-px": {
+        "type": "spinbutton",
+        "default": 10,
+        "min": 2,
+        "max": 80,
+        "step": 1,
+        "units": "px",
+        "description": "Resize step in Resize mode (Ubuntu Sway default: 10px)"
+    },
+    "min-window-size-px": {
+        "type": "spinbutton",
+        "default": 60,
+        "min": 30,
+        "max": 300,
+        "step": 5,
+        "units": "px",
+        "description": "Minimum pane width/height when resizing"
+    },
+    "tile-existing-on-enable": {
+        "type": "switch",
+        "default": true,
+        "description": "Tile existing eligible open windows when enabled"
+    },
+    "focus-wrapping": {
+        "type": "switch",
+        "default": true,
+        "description": "Wrap focus inside containers when reaching an edge"
+    },
+    "focus-follows-mouse": {
+        "type": "switch",
+        "default": true,
+        "description": "Enable sloppy focus-follows-mouse while active (restored on disable)"
+    },
+    "enable-mouse-tiling-drag": {
+        "type": "switch",
+        "default": true,
+        "description": "Enable tiled divider drag handles and Super+Left/Right mouse operations"
+    },
+    "retile-button": {
+        "type": "button",
+        "description": "Retile active workspace now",
+        "callback": "retileWorkspace"
+    },
+    "reload-button": {
+        "type": "button",
+        "description": "Reload configuration (keeps backup snapshot)",
+        "callback": "reloadConfig"
+    },
+    "manage-workspaces": {
+        "type": "switch",
+        "default": true,
+        "description": "Ensure 10 static workspaces (backed up and restored on disable)"
+    },
+    "focus-after-move": {
+        "type": "switch",
+        "default": false,
+        "description": "Follow window when moving to workspace 1-10 (Ubuntu Sway default: false)"
+    },
+    "override-conflicts": {
+        "type": "switch",
+        "default": true,
+        "description": "Temporarily release colliding Cinnamon & applet shortcuts (atomically backed up)"
+    },
+    "disable-muffin-snap": {
+        "type": "switch",
+        "default": true,
+        "description": "Disable Muffin edge-tiling / auto-maximize while active"
+    },
+    "switch-layout-alt-shift": {
+        "type": "switch",
+        "default": true,
+        "description": "Move input-source switching (us/ir) to Alt+Shift via grp:alt_shift_toggle (restored on disable)"
+    },
+    "enable-persian-keysym-aliases": {
+        "type": "switch",
+        "default": true,
+        "description": "Register Persian (ir) keysym aliases alongside Latin keys for --to-code-like behavior"
+    },
+    "enable-arrow-keys": {
+        "type": "switch",
+        "default": true,
+        "description": "Bind Super+Arrows / Super+Shift+Arrows equivalently to H/J/K/L"
+    },
+    "alt-tab-mode": {
+        "type": "combobox",
+        "default": "sway-lru",
+        "options": {
+            "Ubuntu Sway (immediate urgent/LRU switch)": "sway-lru",
+            "Cinnamon default switcher": "cinnamon-default"
+        },
+        "description": "Alt+Tab behavior"
+    },
+    "floating-exceptions": {
+        "type": "list",
+        "description": "Additional floating rules (case-insensitive substring match on WM_CLASS or title)",
+        "columns": [
+            {
+                "id": "pattern",
+                "title": "WM_CLASS / Title pattern",
+                "type": "string",
+                "default": ""
+            }
+        ],
+        "default": []
+    },
+    "kb-focus-left": { "type": "keybinding", "default": "<Super>h", "description": "Focus left" },
+    "kb-focus-down": { "type": "keybinding", "default": "<Super>j", "description": "Focus down" },
+    "kb-focus-up": { "type": "keybinding", "default": "<Super>k", "description": "Focus up" },
+    "kb-focus-right": { "type": "keybinding", "default": "<Super>l", "description": "Focus right" },
+    "kb-move-left": { "type": "keybinding", "default": "<Super><Shift>h", "description": "Move container left" },
+    "kb-move-down": { "type": "keybinding", "default": "<Super><Shift>j", "description": "Move container down" },
+    "kb-move-up": { "type": "keybinding", "default": "<Super><Shift>k", "description": "Move container up" },
+    "kb-move-right": { "type": "keybinding", "default": "<Super><Shift>l", "description": "Move container right" },
+    "kb-split-h": { "type": "keybinding", "default": "<Super>b", "description": "Split horizontally" },
+    "kb-split-v": { "type": "keybinding", "default": "<Super>v", "description": "Split vertically" },
+    "kb-layout-stacking": { "type": "keybinding", "default": "<Super>s", "description": "Stacked container layout" },
+    "kb-layout-tabbed": { "type": "keybinding", "default": "<Super>w", "description": "Tabbed container layout" },
+    "kb-layout-toggle-split": { "type": "keybinding", "default": "<Super>e", "description": "Toggle split layout" },
+    "kb-focus-parent": { "type": "keybinding", "default": "<Super>a", "description": "Focus parent container" },
+    "kb-fullscreen": { "type": "keybinding", "default": "<Super>f", "description": "Toggle fullscreen" },
+    "kb-focus-mode-toggle": { "type": "keybinding", "default": "<Super>space", "description": "Toggle focus between tiling and floating" },
+    "kb-floating-toggle": { "type": "keybinding", "default": "<Super><Shift>space", "description": "Toggle window floating/tiling" },
+    "kb-resize-mode": { "type": "keybinding", "default": "<Super>r", "description": "Enter resize mode" },
+    "kb-scratchpad-move": { "type": "keybinding", "default": "<Super><Shift>minus", "description": "Move window to scratchpad" },
+    "kb-scratchpad-show": { "type": "keybinding", "default": "<Super>minus", "description": "Show / cycle scratchpad window" },
+    "kb-ws-back-and-forth": { "type": "keybinding", "default": "<Super>Tab", "description": "Switch to previous workspace" },
+    "kb-ws-empty": { "type": "keybinding", "default": "<Super>n", "description": "Switch to first empty workspace" },
+    "kb-move-ws-empty": { "type": "keybinding", "default": "<Super><Shift>n", "description": "Move window to first empty workspace" },
+    "kb-move-switch-ws-empty": { "type": "keybinding", "default": "<Super><Shift>m", "description": "Move window to first empty workspace and follow" },
+    "kb-launcher-ws-empty": { "type": "keybinding", "default": "<Super><Shift>d", "description": "Open launcher on first empty workspace" },
+    "kb-top-prev": { "type": "keybinding", "default": "<Super>bracketleft", "description": "Previous top-level container" },
+    "kb-top-next": { "type": "keybinding", "default": "<Super>bracketright", "description": "Next top-level container" },
+    "kb-terminal-cwd": { "type": "keybinding", "default": "<Super>Return", "description": "Launch terminal in active window CWD" },
+    "kb-terminal-default": { "type": "keybinding", "default": "<Super><Shift>Return", "description": "Launch terminal in default directory" },
+    "kb-launcher": { "type": "keybinding", "default": "<Super>d", "description": "Open full Application Drawer" },
+    "kb-kill": { "type": "keybinding", "default": "<Super><Shift>q", "description": "Close focused window" },
+    "kb-reload": { "type": "keybinding", "default": "<Super><Shift>c", "description": "Reload extension configuration" },
+    "kb-window-switcher": { "type": "keybinding", "default": "<Super>p", "description": "Open LRU window switcher" },
+    "kb-help": { "type": "keybinding", "default": "<Super>question::<Super><Shift>slash", "description": "Toggle Keybindings Cheatsheet" },
+    "kb-exit-menu": { "type": "keybinding", "default": "<Super><Shift>e", "description": "Open Logout / Restart / Shutdown menu" }
+}
